@@ -1,0 +1,43 @@
+{
+  "name": "substack-mcp",
+  "version": "0.1.0",
+  "description": "Servidor MCP local de solo lectura para acceder a contenido autorizado de Substack mediante cookies de sesión.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "substack-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke:test": "tsx scripts/smoke-test.ts",
+    "smoke:test:dist": "node dist/scripts/smoke-test.js",
+    "mcp:smoke": "node dist/scripts/mcp-smoke-test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "substack",
+    "reader"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
